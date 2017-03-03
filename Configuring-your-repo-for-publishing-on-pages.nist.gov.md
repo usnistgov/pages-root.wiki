@@ -1,0 +1,30 @@
+# Prerequisites
+* Set up a GitHub account (NIST allows use of your personal account; no need for a separate one; just be sure you have your NIST email address registered as an additional email address on your account, and enable Two-factor Authentication (2FA))
+* Join the `USNISTGOV` organization (see https://github.nist.gov)
+* Create a public GitHub repository within the `USNISTGOV` organization
+* Create a branch within that repository named `nist-pages` containing your Jekyll and other site content
+
+# Configure your repository
+For the rest of these instructions replace `REPO` with the name of your GitHub repository.
+
+1. Log in to your repostory on GitHub: https://github.com/usnistgov/REPO
+1. Click on the Settings tab (near the top of the page, with a gear icon)
+1. Click on Webhooks (in the left side nav bar)
+1. Click the "Add webhook" button (top right corner)
+1. Supply a Payload URL of:  `https://pages.nist.gov/deploy`
+1. Set the Content type to:  `application/json`
+1. Ensure that Secret is blank
+1. Ensure that "Just the `push` event" is selected
+1. Ensure that Active is checked
+1. Click the green "Add webhook" button
+
+If your repo is entirely to support use of pages.nist.gov and does not contain any other branches or code, you may also want to make `nist-pages` the default branch for your repo.  (You must first have created the branch.)
+
+1. While still in the Settings tab, click on Branches in the left nav bar
+1. In the "Default branch" section select `nist-pages` in the pulldown menu, and click the Update button
+
+At this point you will probably have to push an update to your repo's `nist-pages` branch, to cause a *push* operation that will trigger the webhook and result in the publishing of your site.
+
+Your site will be published as: https://pages.nist.gov/REPO
+
+If there are errors building your site, you should receive a copy of those errors in your email.
