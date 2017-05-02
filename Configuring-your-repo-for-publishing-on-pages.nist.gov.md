@@ -5,6 +5,8 @@
 * Create a branch within that repository named `nist-pages` containing your Jekyll and other site content
 
 # Configure your repository
+_(NOTE: we've had to revoke most users' admin access to the repos, so you may not be able to do this part yourself.  If you don't see the Webhooks option in settings then you'll need to submit a request to devops@nist.gov to have the webhook enabled for you.)_
+
 For the rest of these instructions replace `REPO` with the name of your GitHub repository.
 
 1. Log in to your repostory on GitHub: https://github.com/usnistgov/REPO
