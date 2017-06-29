@@ -1,19 +1,20 @@
-# NIST Pages is NOT GitHub
+# NIST Pages is NOT GitHub Pages
 GitHub Pages was developed by (presumably) a team of full time developers.  Their code is proprietary.
 
 NIST Pages was initially developed by one overworked NIST EL IT (ELDST) staffer in less than a week in response to an urgent and pressing need from a lab customer who was unaware that GitHub Pages was not authorized for his use and had invested a lot of development into a collaborative GitHub Pages site for an upcoming deadline.  Ongoing support for NIST Pages is by the same developer in whatever spare handful of hours he can find per month.  The code in use at NIST was originally forked from GSA's 18F group's [pages-server](https://github.com/18F/pages-server) project which was designed to respond to the same need.
 
-NIST Pages provides the same fundamental service, which is to automatically publish static web content pushed to a specific branch in a GitHub repository, processing that content with [Jekyll](http://jekyllrb.com).
+NIST Pages attempts to provide the same fundamental service as GitHub Pages, which is to automatically publish static web content pushed to a specific branch in a GitHub repository, processing that content with [Jekyll](http://jekyllrb.com) which allows you to use templates to easily create a consistent style/theme for your site.
 
-Since NIST Pages is simply an approximation of that basic fundamental GitHub service, you may discover certain specific functionality on GitHub Pages that does not exist or does not function properly on NIST Pages.
+Since NIST Pages is only an approximation of that basic fundamental GitHub service, you may discover certain specific functionality on GitHub Pages that does not exist or does not function properly on NIST Pages.
 
 # Sources of incompatibility
 For the most part, differences you might encounter between GitHub Pages and NIST Pages have to do with the implementation of the Jekyll site building process that extracts your site content from the GitHub repo, processes it, and publishes it on the pages.nist.gov server.
 
-Most issues will be related to NIST lagging behind GitHub in software versions.
+Now that we automatically update the github-pages Ruby gem, software version differences should no longer be a problem.
+Most issues will be related to the rather crude way NIST Pages uses git to synchronize content with GitHub.  There are cases where the local repo can become out of sync with GitHub and updates will fail.  When that happens the only solution for now is to ask us for help at devops@nist.gov .
 
 # Jekyll and Jekyll Plugins
-We are now testing automated updates of Jekyll and specific Jekyll Plugins (see below).  Updates are being performed nightly to install the same version of Jekyll and the authorized Jekyll Plugins to match the versions that GitHub uses.  This is done by updating the Ruby gem `github-pages` on the server, which will pull in the same versions that GitHub uses.
+We now use automated updates of Jekyll and specific Jekyll Plugins (see below).  Updates are performed nightly to install the same version of Jekyll and the authorized Jekyll Plugins to match the versions that GitHub uses.  This is done by updating the Ruby gem `[github-pages](https://github.com/github/pages-gem)` on the server, which will pull in the same versions that GitHub uses.
 
 # Jekyll default plugins and whitelisted plugins
 Jekyll site building on pages.nist.gov is done using safe mode, which prevents arbitrary plugins from being used.  We configure a list of default plugins (loaded by default unless your `_config.yml` file specifies otherwise) and whitelisted plugins (the default plugin list plus some additional ones that are not loaded by default) based on the contents of the `github-pages` rubygem.  These lists are manually updated, but they don't seem to change often.  See https://github.com/github/pages-gem/blob/master/lib/github-pages/plugins.rb for the source of these lists.
