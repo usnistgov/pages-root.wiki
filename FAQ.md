@@ -10,7 +10,7 @@ Usually the root page of your repo:  https://pages.nist.gov/REPO
 ### Is there a template for starting a new Pages site?
 The most complete (but older) Jekyll template is still https://github.com/usnistgov/Pages-Template .  You could start by downloading a zip of that repository into a new empty git repo and using that as a starting point.
 
-For those who are comfortable with GitHub and Jekyll already and don't want the overhead of that project, we're starting to move toward using the instructions at https://pages.nist.gov/nist-header-footer (https://github.com/usnistgov/nist-header-footer) .  We may eventually change the Pages-Template template to use this same method of linking in the required NIST headers/footers/exit scripts, rather than making separate copies for every repo.
+For those who are comfortable with GitHub and Jekyll already and don't want the overhead of that project, we're starting to move toward using the instructions at https://pages.nist.gov/nist-header-footer (https://github.com/usnistgov/nist-header-footer).  We may eventually change the Pages-Template template to use this same method of linking in the required NIST headers/footers/exit scripts, rather than making separate copies for every repo.
 
 There are big advantages of using the latter method:
 * Trivial to set up - paste 3 lines into your template(s) HEAD section and it just works
