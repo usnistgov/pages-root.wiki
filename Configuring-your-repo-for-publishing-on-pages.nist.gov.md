@@ -1,6 +1,6 @@
 # Prerequisites
 * Set up a GitHub account (NIST allows use of your personal account; no need for a separate one; just be sure you have your NIST email address registered as an additional email address on your account, and enable Two-factor Authentication (2FA))
-* Join the `USNISTGOV` organization (see https://github.nist.gov)
+* Join the `USNISTGOV` organization (see http://github.nist.gov)
 * Create a public GitHub repository within the `USNISTGOV` organization
 * Create a branch within that repository named `nist-pages` containing your Jekyll and other site content
 
