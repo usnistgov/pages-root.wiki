@@ -30,3 +30,15 @@ At this point you will probably have to push an update to your repo's `nist-page
 Your site will be published as: https://pages.nist.gov/REPO
 
 If there are errors building your site, you should receive a copy of those errors in your email.
+
+# NEW: Protect the `nist-pages` branch
+Please note that the pages server operates by cloning your repo from github, therefore in order to avoid problems you must avoid actions such as `git push --force` or any other sort of action that will force the server into a situation where it must merge your new commits.  (It can't!)  Commits you make to your branch must be fast-forwardable.
+
+Therefore it is strongly recommended to go into the branch settings for your repo and make `nist-pages` a [protected branch](https://help.github.com/articles/about-protected-branches/).  This will cause github to refuse force-pushes and a number of other similarly destructive operations and prevent problems with the Pages server.
+
+Instructions for doing this can be found [here](https://help.github.com/articles/configuring-protected-branches/) but basically:
+1. Go into your repo settings
+1. Click Branches in the left menu
+1. Under Protected Branches select the `nist-pages` branch
+1. Select "Protect this branch"
+1. Click "Save changes"
