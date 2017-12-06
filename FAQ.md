@@ -1,5 +1,5 @@
 ### Anything I should not do with `git`?
-Yes, the following things are known to case problems requiring manual intervention with the Pages server:
+Yes, the following things are known to cause problems requiring manual intervention with the Pages server:
 1. DO NOT use *force-pushes* (see [here](https://github.com/usnistgov/pages-root/wiki/Configuring-your-repo-for-publishing-on-pages.nist.gov#new-protect-the-nist-pages-branch) for more info and a way to prevent inadvertent force-pushes).
 1. DO NOT delete your repo and recreate one with the same name.  (If you must start over, either ask for assistance from pages@nist.gov or delete it and then wait overnight until the old site is removed before creating the new one.)
 
