@@ -33,6 +33,6 @@ Although PAO has stated the requirement that all NIST public web pages must have
 leaveNotice is a fork of a general purpose (non-NIST) exit script. Minimal NIST-specific customizations and defaults have been applied so it should work for most purposes without any additional configuration, but see the documentation on that page if you need to adjust the URL matching rules for what is considered "non-NIST" or change the text in the popup.
 
 ## Google Analytics
-To enable Google Analytics for your repo's site, you must add the following script tag to your master page template (i.e. to every page):
+To enable Google Analytics for your repo's site (required), you must add the following script tag to your master page template (i.e. to every page):
 
 `<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=NIST&subagency=github&pua=UA-42404149-54&yt=true&exts=ppsx,pps,f90,sch,rtf,wrl,txz,m1v,xlsm,msi,xsd,f,tif,eps,mpg,xml,pl,xlt,c"></script>`
