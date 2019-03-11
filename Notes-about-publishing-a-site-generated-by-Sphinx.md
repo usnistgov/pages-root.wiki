@@ -39,7 +39,5 @@ $(document).ready(function(){
 });
 </script>
 <link rel="stylesheet" type="text/css" href="https://pages.nist.gov/leaveNotice/css/jquery.leaveNotice.css" />
-
-<html class="nist-footer-bottom">
 {% endblock %}
 ```
