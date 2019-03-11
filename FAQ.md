@@ -25,4 +25,4 @@ There are big advantages of using the latter method:
 * That means you don't need to do anything when they're updated
 
 ### Can I simply publish a pre-generated static site, e.g. via Sphinx or other software, without messing with Jekyll?
-Yes - just place an empty file named `.nojekyll` (note the dot!) in the root of your `nist-pages` branch to prevent Jekyll from processing the files. (Jekyll often will not interfere, but if you have any directory names starting with an underscore, Jekyll will not publish them.) See [here](usnistgov/pages-root/wiki/) for more info.
+Yes - just place an empty file named `.nojekyll` (note the dot!) in the root of your `nist-pages` branch to prevent Jekyll from processing the files. (Jekyll often will not interfere, but if you have any directory names starting with an underscore, Jekyll will not publish them.) See [here](https://github.com/usnistgov/pages-root/wiki/Notes-about-publishing-a-site-generated-by-Sphinx) for more info.
