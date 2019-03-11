@@ -44,7 +44,7 @@ jekyll-default-layout | X
 jekyll-titles-from-headings | X
 jekyll-include-cache | 
 jekyll-octicons | 
-~~jekyll-remote-theme~~ | (DISABLED at NIST - requires modifications)
+jekyll-remote-theme | 
 
 # How do I configure plugins for my site?
 To set specific plugins you want to use on your site (assuming they're on the list above), add the following to your `_config.yml` file:
