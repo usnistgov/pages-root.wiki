@@ -21,11 +21,12 @@ Jekyll site building on pages.nist.gov is done using safe mode, which prevents a
 
 All other plugins will be denied.
 
-As of 3/3/2017, the configured plugins are:
+As of 3/11/2019, the configured plugins are:
 
 Plugin | Default?
 :--- | :---:
 jekyll-coffeescript | X
+jekyll-commonmark-ghpages | X
 jekyll-feed | 
 jekyll-gist | X
 jekyll-github-metadata | X
@@ -42,6 +43,8 @@ jekyll-readme-index | X
 jekyll-default-layout | X
 jekyll-titles-from-headings | X
 jekyll-include-cache | 
+jekyll-octicons | 
+jekyll-remote-theme | 
 
 # How do I configure plugins for my site?
 To set specific plugins you want to use on your site (assuming they're on the list above), add the following to your `_config.yml` file:
