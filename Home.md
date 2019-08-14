@@ -10,7 +10,7 @@ Both services use [Jekyll](http://jekyllrb.com) as a templating preprocessor to 
 NIST Pages is a best-effort approximation of the GitHub Pages functionality.  It is a fork of the [18F pages-server](https://github.com/18f/pages-server) code base that has been extended with new features and customized for NIST's use cases over time.
 
 ## Can I publish my stuff on pages.nist.gov?
-If you are a member of the `USNISTGOV` organization on GitHub and your repository is public then technically yes it can be published, however you must first obtain approval from your laboratory's Information Coordinator (IC) to validate that you have an acceptable use case, that your information is releasable, and that your site conforms to NIST public web site branding requirements (headers, etc.) and policies.
+If you and your repo are part of the `USNISTGOV` organization on GitHub and your repository is public then technically yes it can be published on pages.nist.gov, however you must first obtain approval from your laboratory's Information Coordinator (IC) to validate that you have an acceptable use case, that your information is releasable, and that your site conforms to NIST public web site branding requirements (headers, etc.) and policies.
 
 If you are not yet a GitHub `USNISTGOV` organization member, please first see https://github.nist.gov/ for the Rules of Behavior form that must be filled out and submitted, and further instructions.
 
