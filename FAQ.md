@@ -30,6 +30,10 @@ Yes. Without specific configuration Jekyll generally just copies files it doesn'
 To prevent any interference from Jekyll processing, just place an empty file named `.nojekyll` (note the dot!) in the root of your `nist-pages` branch. This will simply copy the source tree verbatim without any Jekyll processing at all. See also [this entry about Sphinx](https://github.com/usnistgov/pages-root/wiki/Notes-about-publishing-a-site-generated-by-Sphinx) for more info.
 
 ### Do I need a Gemfile or Gemfile.lock in my repo?
-No. The `nist-pages` branch should not have `Gemfile` or `Gemfile.lock` included. If you do include them or have included them in the past then you may run into versioning problems with the ruby gems that Jekyll tries to load. If your repo already has one or both, please remove them from your repo. If you only had a `Gemfile` in the repo then the server will have generated its own copy of `Gemfile.lock` which will have to be manually removed. Please contact pages@nist.gov if you only have/remove a `Gemfile` so the lock file can be removed from the server.
+No. The `nist-pages` branch generally should not have `Gemfile` or `Gemfile.lock` included. If you do include them or have included them in the past then you may run into versioning problems with the ruby gems that Jekyll tries to load. If your repo already has one or both, please remove them from your repo. If you only had a `Gemfile` in the repo then the server will have generated its own copy of `Gemfile.lock` which will have to be manually removed. Please contact pages@nist.gov if you only have/remove a `Gemfile` so the lock file can be removed from the server.
 
 If there are any ruby gems (e.g. Jekyll plugins) used by your site, they should be listed only in your `_config.yaml` file. Jekyll will take care of the rest.
+
+Note that there may be use cases where a `Gemfile` might be needed to enforce specific versioning, however those are specialized cases and having it will make your site more fragile in terms of the Pages build process. Therefore it's not recommended.
+
+Also note that if the build process detects a `Gemfile.lock` without any `Gemfile` then it will remove the lock file before running Jekyll.
