@@ -32,10 +32,14 @@ Although PAO has stated the requirement that all NIST public web pages must have
 
 leaveNotice is a fork of a general purpose (non-NIST) exit script. Minimal NIST-specific customizations and defaults have been applied so it should work for most purposes without any additional configuration, but see the documentation on that page if you need to adjust the URL matching rules for what is considered "non-NIST" or change the text in the popup.
 
-## Google Analytics
+## Google Analytics (REVISED)
 To enable Google Analytics for your repo's site (required), you must add the following script tag to your master page template (i.e. to every page):
 
 ```
-<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=NIST&subagency=github&pua=UA-42404149-54&yt=true&exts=ppsx,pps,f90,sch,rtf,wrl,txz,m1v,xlsm,msi,xsd,f,tif,eps,mpg,xml,pl,xlt,c">
+<script async type="text/javascript" id="_fed_an_ua_tag" src="https://dap.digitalgov.gov/Universal-Federated-Analytics-Min.js?agency=NIST&subagency=github&pua=UA-66610693-1&yt=true&exts=ppsx,pps,f90,sch,rtf,wrl,txz,m1v,xlsm,msi,xsd,f,tif,eps,mpg,xml,pl,xlt,c">
 </script>
 ```
+
+*UPDATED:* The recommended GA code embedded in the script tag has been updated! Please update your site when you can.
+
+Currently we are asking you to use this GA code so that the site administrators can monitor server-wide traffic patterns. Some pages sites seem to be using their own tags, I guess so they can see their own metrics. That makes sense but it means that we're unable to get a full systemic view of all traffic. If you are in this situation and able to test this, you can try adding two script tags as above: one with the provided GA code and one with your own. I don't know if this will work. If you try it please let me know if it works! (You'll need to look for errors in your browser console.)
