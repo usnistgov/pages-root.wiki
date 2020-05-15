@@ -14,3 +14,14 @@ If you and your repo are part of the `USNISTGOV` organization on GitHub and your
 
 If you are not yet a GitHub `USNISTGOV` organization member, please first see https://github.nist.gov/ for the Rules of Behavior form that must be filled out and submitted, and further instructions.
 
+## What should I *NOT* publish on Pages?
+
+* Sites requiring high availability (little to no down time). Pages is a simple single server intended to supply low-criticality data and information. It could go down for updates at any time.
+* Sites with dynamic pages (contents computed on the server side on the fly) cannot be hosted on Pages.
+* Information that has not been approved for release by your information coordinator (IC) should not be put on Pages.
+* Do not use it for random file sharing! Everything on Pages should be part of a GitHub repo that corresponds to a legitimate NIST project.
+* No personal files.
+* No Personally Identifiable Information (PII)
+* *Pages is only authorized for low sensitivity, low availability, and low integrity information.*
+* As one public face of NIST, sites on Pages should represent NIST well; e.g. look professional, adhere to the PAO site branding guidelines, be as accessible as possible, and provide useful data in a useful way.
+* Please refrain from leaving incomplete Pages sites set up. If they're no longer needed or not working, remove the repo, or move aside the `nist-pages` branch until you can complete it.
