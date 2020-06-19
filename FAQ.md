@@ -37,3 +37,5 @@ If there are any ruby gems (e.g. Jekyll plugins) used by your site, they should 
 Note that there may be use cases where a `Gemfile` might be needed to enforce specific versioning, however those are specialized cases and having it will make your site more fragile in terms of the Pages build process. Therefore it's not recommended.
 
 Also note that if the build process detects a `Gemfile.lock` without any `Gemfile` then it will remove the lock file before running Jekyll.
+
+*Additional info* - If you have a Gemfile in the nist-pages branch (which again, 99% of cases should *not* have), please be absolutely certain that it does not specify a version of Jekyll that is newer than the GitHub-approved version. This happened recently and it caused a lot of difficult-to-track-down problems. You can find the list of GitHub-approved versions, the same versions NIST pages uses, here: https://pages.github.com/versions/
