@@ -1,5 +1,10 @@
 # Using pages.nist.gov (for NIST staff)
 
+## IMPORTANT UPDATE
+Because of all the problems with supporting Gemfiles and use of bundler, I have now disabled use of bundler on the pages server. Jekyll will now be called directly and there is no way to request specific gem versions anymore.
+
+If you experience any problems with this, please create an Issue at https://github.com/usnistgov/pages-root/issues or contact pages@nist.gov. I manually tested a few of the sites that had Gemfiles and they still seemed to be building just fine. Note that I have not updated the rest of the Wiki with this change yet, until I'm sure it doesn't hurt anything.
+
 ## What is Pages?
 The NIST Pages service (pages.nist.gov) is an approximation of the service provided by GitHub Pages (github.io).  GitHub Pages does not conform to various federal government and NIST-specific IT security policies; in particular it does not require https access, and the information is not provided from a nist.gov DNS domain or SSL certificate among other things.
 
