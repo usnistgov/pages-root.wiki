@@ -3,6 +3,7 @@
 * Join the `USNISTGOV` organization (see http://github.nist.gov)
 * Create a public GitHub repository within the `USNISTGOV` organization
 * Create a branch within that repository named `nist-pages` containing your Jekyll and other site content
+   * Make sure you’ve added NIST required headers/footers and Google Analytics to every page of your site
 
 # Configure your repository
 _(NOTE: we've had to revoke most users' admin access to the repos, so you may not be able to do this part yourself.  If you don't see the Webhooks option in settings then you'll need to submit a request to devops@nist.gov to have the webhook enabled for you.)_
