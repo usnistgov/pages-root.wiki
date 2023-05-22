@@ -3,6 +3,13 @@
 * Join the `USNISTGOV` organization (see http://github.nist.gov)
 * Create a public GitHub repository within the `USNISTGOV` organization
 * Create a branch within that repository named `nist-pages` containing your Jekyll and other site content
+   * You probably do not want `nist-pages` to inherit the history of one of your existing branches.
+   To [create a new empty branch](https://stackoverflow.com/a/34100189/2019542):
+      ```shell
+      git switch --orphan nist-pages
+      git commit --allow-empty -m "Initial commit on orphan branch"
+      git push --set-upstream origin nist-pages
+      ``` 
    * Make sure you’ve added NIST required headers/footers and Google Analytics to every page of your site as described [Here](https://github.com/usnistgov/pages-root/wiki/Adding-NIST-required-branding-and-features-to-your-site)
 
 # Configure your repository
