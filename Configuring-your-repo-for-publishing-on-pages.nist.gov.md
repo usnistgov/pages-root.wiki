@@ -3,7 +3,7 @@
 * Join the `USNISTGOV` organization (see http://github.nist.gov)
 * Create a public GitHub repository within the `USNISTGOV` organization
 * Create a branch within that repository named `nist-pages` containing your Jekyll and other site content
-   * You probably do not want `nist-pages` to inherit the history of one of your existing branches.
+   * You probably do not want `nist-pages` to inherit the history of your existing branches.
    To [create a new empty branch](https://stackoverflow.com/a/34100189/2019542):
       ```shell
       git switch --orphan nist-pages
