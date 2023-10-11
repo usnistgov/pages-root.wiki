@@ -10,12 +10,7 @@ The initial creation of a new site has been somewhat fragile and it would be bes
 ## It didn't work. Can I test against GitHub Pages?
 By policy: no.
 
-## How can I develop my site without publishing every little update?
-You can install Jekyll (http://jekyllrb.com) on your workstation and build your site locally before committing changes to the repo.  Note that if you do this you will probably want to add `_site` to your `.gitignore` file.  (Usually you would not want to put the generated site contents under git version control since it can and will be regenerated.)
-
-Running `jekyll serve` in the root of your local repository will start a local web server process on your workstation, usually on port 4000.  Open a browser window and go to https://localhost:4000/REPO/ (note the trailing slash!).
-
-## Any required `_config.yml` settings?
+## Any required Jekyll `_config.yml` settings?
 To get the paths to work right on pages.nist.gov I recommend at a minimum:
 
 ```yaml
@@ -23,3 +18,16 @@ baseurl: "/REPO"
 ```
 
 That's not strictly needed if you have a single page site for example.
+
+## How can I develop my site without publishing every little update?
+You can run jekyll locally on your workstation while you develop your site to avoid having to push hundreds of test changes up to github. You will need the correct version of ruby on your workstation (see https://pages.github.com/versions).
+
+Once that is installed you can install Jekyll and all the Pages-related plugins and modules by installing the `github-pages` gem.
+
+```gem install github-pages```
+
+You should add `_site` to your `.gitignore` file. (This is where a local Jekyll instance will place the generated HTML, but it's not necessary to place generated HTML under version control since you can just regenerate it.)
+
+Running `jekyll serve` in the root of your local repository will start a local web server process on your workstation, usually on port 4000. It should generate the site into `_site` and then continue to watch for files to change. If you change any of the source files it should regenerate the site.
+
+Then just open a browser window and go to https://localhost:4000/REPO/ *(note the trailing slash!).*
