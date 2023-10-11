@@ -3,10 +3,12 @@ Yes, the following things are known to cause problems requiring manual intervent
 1. DO NOT use *force-pushes* (see [here](https://github.com/usnistgov/pages-root/wiki/Configuring-your-repo-for-publishing-on-pages.nist.gov#new-protect-the-nist-pages-branch) for more info and a way to prevent inadvertent force-pushes).
 1. DO NOT delete your repo and recreate one with the same name.  (If you must start over, either ask for assistance from pages@nist.gov or delete it and then wait overnight until the old site is removed before creating the new one.)
 
-Most problems occur because people aren't aware that the Pages server uses a clone of your repository which it attempts to update via `git pull`.  If the pull fails, e.g. because manual merging is required, the build will fail.
+Most problems occur because people aren't aware that the Pages server uses a clone of your repository which it attempts to update via `git pull`.  If the pull fails, e.g. because manual merging is required, the build may fail.
+
+Pages has been made more robust in handling merge problems - it now falls back to a force-pull which has resolved most of the merge problems we used to experience. However if you are getting merge errors reported in your build log, let me know at pages@nist.gov .
 
 ### Can I publish content from a different organization or my personal account?
-Generally no, although there is precedent for publishing NIST-related content from a non-`USNISTGOV` GitHub organization that is highly related to NIST business and is appropriate to publish under the nist.gov domain, but a special exception would have to be made.  Contact pages@nist.gov if you believe you have such a case.
+Generally no, although there is precedent for publishing NIST-related content from a non-`USNISTGOV` GitHub organization that is highly related to NIST business and is appropriate to publish under the nist.gov domain, but a special exception and code changes would have to be made. Contact pages@nist.gov if you believe you have such a case.
 
 ### What was the URL for the build report?
 https://pages.nist.gov/REPO/build.log
@@ -32,13 +34,9 @@ To prevent any interference from Jekyll processing, just place an empty file nam
 ### Do I need a Gemfile or Gemfile.lock in my repo?
 No. The `nist-pages` branch generally should not have `Gemfile` or `Gemfile.lock` included. Gemfiles are usually only needed for Ruby applications - but those should almost always reside in the `master` branch. The only real exception is if you use `bundler` in combination with `jekyll serve` to test your Jekyll site generation with a local web server and browser before committing changes to the repo which will publish them immediately, possibly before you're ready. If that is your use case you still don't need to use `bundler` and Gemfiles - you can manually install the GitHub-approved gems ( `gem install github-pages` ) and then run jekyll directly ( `jekyll serve` ) without much more effort, and your pages site will be more robust.
 
-If you do include them or have included them in the past then you may run into versioning problems with the ruby gems that Jekyll tries to load. If your repo already has one or both, please remove them from your repo. If you only had a `Gemfile` in the repo then the server will have generated its own copy of `Gemfile.lock` which will have to be manually removed. Please contact pages@nist.gov if you only have/remove a `Gemfile` so the lock file can be removed from the server.
+If there are any ruby gems (e.g. Jekyll plugins) used by your site, they should be listed only in your `_config.yaml` file. They must be in Pages' whitelist or they will be ignored.
 
-If there are any ruby gems (e.g. Jekyll plugins) used by your site, they should be listed only in your `_config.yaml` file. Jekyll will take care of the rest.
-
-Note that there may be use cases where a `Gemfile` might be needed to enforce specific versioning, however those are specialized cases and having it will make your site more fragile in terms of the Pages build process. Therefore it's not recommended.
-
-Also note that if the build process detects a `Gemfile.lock` without any `Gemfile` then it will remove the lock file before running Jekyll.
+Note that if the build process detects a `Gemfile.lock` without any `Gemfile` then it will remove the lock file before running Jekyll.
 
 *Additional info* - If you have a Gemfile in the `nist-pages` branch (which again, 99% of cases should *not* have), please be absolutely certain that it does not specify a version of Jekyll that is newer than the GitHub-approved version. This happened recently and it caused a lot of difficult-to-track-down problems. You can find the list of GitHub-approved versions, the same versions NIST pages uses, here: https://pages.github.com/versions/
 
