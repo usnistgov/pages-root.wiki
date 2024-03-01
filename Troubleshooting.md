@@ -31,3 +31,7 @@ You should add `_site` to your `.gitignore` file. (This is where a local Jekyll 
 Running `jekyll serve` in the root of your local repository will start a local web server process on your workstation, usually on port 4000. It should generate the site into `_site` and then continue to watch for files to change. If you change any of the source files it should regenerate the site.
 
 Then just open a browser window and go to https://localhost:4000/REPO/ *(note the trailing slash!).*
+
+## My site publishes okay but overnight it keeps disappearing from the server until I push another commit
+
+If you publish your site to pages and all seems well, but then you sometimes get 404 "Not Found" errors, the problem is most likely that the source GitHub repo has not been made public. There is a nightly cleanup job that removes stale repos and one of the criteria is that the site (a) has a nist-pages branch and (b) is public. If either of these is not true, the repo and the generated site will be removed from Pages. If your webhook is still configured, the site will still publish upon pushing to GitHub, but the cleanup script will find it and remove it later. I will try to figure out a way to make this behavior more obvious (maybe an email alert to the repo owner when a site is purged, and testing for public status before the initial publication?) but for now just be aware that if your site seems to disappear randomly, this is probably why.
