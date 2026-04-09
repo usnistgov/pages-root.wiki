@@ -14,7 +14,7 @@ NIST Pages is a best-effort approximation of the GitHub Pages functionality.  It
 ## Can I publish my stuff on pages.nist.gov?
 If you and your repo are part of the `USNISTGOV` organization on GitHub and your repository is public then technically yes it can be published on pages.nist.gov, however you must first obtain approval from your laboratory's Information Coordinator (IC) to validate that you have an acceptable use case, that your information is releasable, and that your site conforms to NIST public web site branding requirements (headers, etc.) and policies.
 
-If you are not yet a GitHub `USNISTGOV` organization member, please first see https://github.nist.gov/ for the Rules of Behavior form that must be filled out and submitted, and further instructions.
+To request membership to GitHub USNISTGOV, complete the [ServiceNow account request form](https://nist.servicenowservices.com/self_service?id=sc_cat_item&sys_id=9cc176c61bccf4d0b96a98ad9c4bcb58).
 
 ## What should I *NOT* publish on Pages?
 * *Pages is only authorized for low sensitivity, low availability, and low integrity information.*
