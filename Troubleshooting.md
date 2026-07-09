@@ -1,3 +1,5 @@
+## *NOTE:* Anywhere in this wiki, if you see `REPO`, you should replace that with the name of your repo!
+
 ## What self-help tools are available to me?
 In general there are two ways errors will be reported to you.  They both contain the same information, a log of the output of the build process.
 
